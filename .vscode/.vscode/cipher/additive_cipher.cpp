@@ -58,7 +58,13 @@ int main(){
     int key = 15;
     string ciphertext = encryption("hello", 15);
     string plaintext_decrypt = decryption(ciphertext, key);
-    cout << "Encryption string '" << plaintext << "' with key = " << key << ": " << ciphertext << endl;
-    cout << "Decryption string '" << ciphertext << "' with key = " << key << ": " << plaintext_decrypt;
+    //cout << "Encryption string '" << plaintext << "' with key = " << key << ": " << ciphertext << endl;
+    //cout << "Decryption string '" << ciphertext << "' with key = " << key << ": " << plaintext_decrypt;
+
+    string c1 = "UVACLYFZLJBYL";
+    int k1 = 7;
+    cout << "Decryption string '" << c1 << "' with key = " << k1 << ": " << decryption(c1, k1);
+
+    
     return 0;
 }
